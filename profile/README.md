@@ -5,7 +5,7 @@
 </p>
 
 <h1 align="center">Agentsia</h1>
-<p align="center"><em>applied intelligence</em> · <a href="https://agentsia.ai">agentsia.ai</a></p>
+<p align="center"><em>amplified intelligence</em> · <a href="https://agentsia.ai">agentsia.ai</a></p>
 
 ---
 
